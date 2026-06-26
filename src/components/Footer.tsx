@@ -1,4 +1,4 @@
-import { Cpu, Github, Twitter, Linkedin, Shield } from 'lucide-react';
+import { Cpu, Github, Linkedin, Shield } from 'lucide-react';
 
 export default function Footer() {
   const currentYear = 2026;
@@ -49,9 +49,6 @@ export default function Footer() {
           <div className="flex items-center gap-4">
             <a href="https://github.com/eklavyadev" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="Eklavya Chandra Singh GitHub Profile">
               <Github className="w-4 h-4" />
-            </a>
-            <a href="https://x.com/EklavyaChandra" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="Eklavya Chandra Singh Twitter Account">
-              <Twitter className="w-4 h-4" />
             </a>
             <a href="https://www.linkedin.com/in/eklavyadev/" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="Eklavya Chandra Singh LinkedIn Profile">
               <Linkedin className="w-4 h-4" />
