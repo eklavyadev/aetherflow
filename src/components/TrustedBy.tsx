@@ -1,12 +1,18 @@
-import { Database, Cpu, Hexagon, BarChart2, Layers, Shuffle } from 'lucide-react';
+import { Database, Cpu, Hexagon, BarChart2, Layers, Shuffle, Zap, Cloud, Globe, Code, Terminal } from 'lucide-react';
 
 const brands = [
-  { name: 'AetherDB', icon: Database },
-  { name: 'QuantCore', icon: BarChart2 },
-  { name: 'VertexLabs', icon: Cpu },
-  { name: 'Siphon', icon: Layers },
-  { name: 'HexaData', icon: Hexagon },
-  { name: 'LogiChain', icon: Shuffle },
+  { name: 'AetherDB', icon: Database, color: '#FF9932' },
+  { name: 'QuantCore', icon: BarChart2, color: '#D9E8E2' },
+  { name: 'VertexLabs', icon: Cpu, color: '#FF9932' },
+  { name: 'Siphon', icon: Layers, color: '#D9E8E2' },
+  { name: 'HexaData', icon: Hexagon, color: '#FF9932' },
+  { name: 'LogiChain', icon: Shuffle, color: '#D9E8E2' },
+  { name: 'NeuralNet', icon: Zap, color: '#FF9932' },
+  { name: 'CloudScale', icon: Cloud, color: '#D9E8E2' },
+  { name: 'GlobalFlow', icon: Globe, color: '#FF9932' },
+  { name: 'DevOps', icon: Terminal, color: '#D9E8E2' },
+  { name: 'CodeBase', icon: Code, color: '#FF9932' },
+  { name: 'DataSync', icon: Layers, color: '#D9E8E2' },
 ];
 
 export default function TrustedBy() {
@@ -30,10 +36,17 @@ export default function TrustedBy() {
             return (
               <div 
                 key={`b1-${idx}`} 
-                className="flex items-center gap-2.5 text-mystic-mint/40 hover:text-mystic-mint/80 transition-colors duration-200 cursor-pointer"
+                className="flex items-center gap-2.5 text-mystic-mint/40 hover:text-mystic-mint/80 transition-all duration-300 cursor-pointer group"
+                style={{ animationDelay: `${idx * 100}ms` }}
               >
-                <Icon className="w-5 h-5 text-deep-saffron/80" />
-                <span className="font-mono text-sm font-bold tracking-wider uppercase">{brand.name}</span>
+                <div className="relative">
+                  <Icon 
+                    className="w-6 h-6 transition-all duration-300 group-hover:scale-125 group-hover:rotate-12" 
+                    style={{ color: brand.color }}
+                  />
+                  <div className="absolute inset-0 bg-deep-saffron/20 rounded-full blur-md opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                </div>
+                <span className="font-mono text-sm font-bold tracking-wider uppercase group-hover:tracking-widest transition-all duration-300">{brand.name}</span>
               </div>
             );
           })}
@@ -45,10 +58,17 @@ export default function TrustedBy() {
             return (
               <div 
                 key={`b2-${idx}`} 
-                className="flex items-center gap-2.5 text-mystic-mint/40 hover:text-mystic-mint/80 transition-colors duration-200 cursor-pointer"
+                className="flex items-center gap-2.5 text-mystic-mint/40 hover:text-mystic-mint/80 transition-all duration-300 cursor-pointer group"
+                style={{ animationDelay: `${idx * 100}ms` }}
               >
-                <Icon className="w-5 h-5 text-deep-saffron/80" />
-                <span className="font-mono text-sm font-bold tracking-wider uppercase">{brand.name}</span>
+                <div className="relative">
+                  <Icon 
+                    className="w-6 h-6 transition-all duration-300 group-hover:scale-125 group-hover:rotate-12" 
+                    style={{ color: brand.color }}
+                  />
+                  <div className="absolute inset-0 bg-deep-saffron/20 rounded-full blur-md opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                </div>
+                <span className="font-mono text-sm font-bold tracking-wider uppercase group-hover:tracking-widest transition-all duration-300">{brand.name}</span>
               </div>
             );
           })}

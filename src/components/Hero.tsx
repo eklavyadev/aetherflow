@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { ArrowRight, Sparkles, CheckCircle2, Shield, Activity, Cpu } from 'lucide-react';
+import ThreeGrid from './ThreeGrid';
 
 export default function Hero() {
   const [metricValue, setMetricValue] = useState(1420);
@@ -114,10 +115,15 @@ export default function Hero() {
         {/* Right Column: Dashboard Illustration and Metric Cards */}
         <div className="lg:col-span-5 relative flex justify-center items-center z-10 w-full">
           
+          {/* Three.js Background Grid */}
+          <div className="absolute inset-0 opacity-30 pointer-events-none">
+            <ThreeGrid />
+          </div>
+
           {/* Main Glass Panel Stage */}
           <div 
             id="hero-dashboard-container"
-            className="relative w-full max-w-md aspect-square glass-panel rounded-2xl p-6 glow-mint border border-mystic-mint/10 overflow-hidden shadow-2xl animate-float"
+            className="relative w-full max-w-md aspect-square glass-panel rounded-2xl p-6 glow-mint border border-mystic-mint/10 overflow-hidden shadow-2xl animate-float z-10"
           >
             {/* Visual Header representing an IDE or visual agent builder */}
             <div className="flex items-center justify-between border-b border-mystic-mint/10 pb-4 mb-4">

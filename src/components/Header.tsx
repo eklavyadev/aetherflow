@@ -4,6 +4,7 @@ import { Menu, X, Cpu, ArrowRight } from 'lucide-react';
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
+  const [scrollProgress, setScrollProgress] = useState(0);
 
   // Toggle header background opacity based on scroll coordinate
   useEffect(() => {
@@ -13,6 +14,12 @@ export default function Header() {
       } else {
         setIsScrolled(false);
       }
+
+      // Calculate scroll progress
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = (scrollTop / docHeight) * 100;
+      setScrollProgress(Math.min(progress, 100));
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
@@ -37,6 +44,11 @@ export default function Header() {
         }
       `}
     >
+      {/* Scroll Progress Bar */}
+      <div 
+        className="absolute bottom-0 left-0 h-[2px] bg-gradient-to-r from-deep-saffron to-mystic-mint transition-all duration-150 ease-out"
+        style={{ width: `${scrollProgress}%` }}
+      />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
         
         {/* Typographic Logo */}

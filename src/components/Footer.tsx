@@ -7,21 +7,21 @@ export default function Footer() {
     { name: 'Core Pipeline', href: '#features' },
     { name: 'Architecture', href: '#architecture' },
     { name: 'Pricing Plans', href: '#pricing' },
-    { name: 'Integration Guides', href: '#' },
+    { name: 'Integration Guides', href: '#features' },
   ];
 
   const resourcesLinks = [
-    { name: 'Documentation', href: '#' },
-    { name: 'API Reference', href: '#' },
-    { name: 'Security Whitepaper', href: '#' },
-    { name: 'Status Monitor', href: '#' },
+    { name: 'Documentation', href: '#features' },
+    { name: 'API Reference', href: '#architecture' },
+    { name: 'Security Whitepaper', href: '#hero' },
+    { name: 'Status Monitor', href: '#hero' },
   ];
 
   const companyLinks = [
-    { name: 'About Team', href: '#' },
-    { name: 'Careers', href: '#' },
-    { name: 'Legal / Terms', href: '#' },
-    { name: 'Contact Sales', href: '#' },
+    { name: 'About Team', href: '#hero' },
+    { name: 'Careers', href: '#hero' },
+    { name: 'Legal / Terms', href: '#hero' },
+    { name: 'Contact Sales', href: '#pricing' },
   ];
 
   return (
@@ -47,13 +47,13 @@ export default function Footer() {
           
           {/* Social Icons row */}
           <div className="flex items-center gap-4">
-            <a href="#" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="AetherFlow GitHub Profile">
+            <a href="https://github.com/eklavyadev/aetherflow" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="AetherFlow GitHub Profile">
               <Github className="w-4 h-4" />
             </a>
-            <a href="#" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="AetherFlow Twitter Account">
+            <a href="https://twitter.com/aetherflow" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="AetherFlow Twitter Account">
               <Twitter className="w-4 h-4" />
             </a>
-            <a href="#" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="AetherFlow LinkedIn Profile">
+            <a href="https://linkedin.com/company/aetherflow" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="AetherFlow LinkedIn Profile">
               <Linkedin className="w-4 h-4" />
             </a>
           </div>

@@ -1,8 +1,3 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
- */
-
 import { useState, useEffect } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
@@ -15,12 +10,12 @@ import Metrics from './components/Metrics';
 import FAQ from './components/FAQ';
 import CTA from './components/CTA';
 import Footer from './components/Footer';
+import StarBackground from './components/StarBackground';
 import { Cpu } from 'lucide-react';
 
 export default function App() {
   const [isLoading, setIsLoading] = useState(true);
 
-  // Micro layout loader matching performance specifications (< 500ms, non-blocking TTI)
   useEffect(() => {
     const timer = setTimeout(() => {
       setIsLoading(false);
@@ -30,6 +25,7 @@ export default function App() {
 
   if (isLoading) {
     return (
+      <>
       <div 
         id="app-loader"
         className="fixed inset-0 z-50 bg-oceanic-noir flex flex-col items-center justify-center text-mystic-mint"
@@ -43,18 +39,18 @@ export default function App() {
           </span>
         </div>
       </div>
+      </>
     );
   }
 
   return (
     <div id="app-root" className="min-h-screen bg-oceanic-noir text-mystic-mint flex flex-col relative overflow-hidden">
+      {/* Three.js Star Background */}
+      <StarBackground />
+      
       {/* Elegant Dark Background Patterns */}
       <div 
-        className="absolute inset-0 z-0 pointer-events-none opacity-20" 
-        style={{
-          backgroundImage: 'radial-gradient(#FF9932 0.5px, transparent 0.5px)', 
-          backgroundSize: '24px 24px'
-        }}
+        className="absolute inset-0 z-0 pointer-events-none animated-dotted-grid" 
       />
       <div 
         className="absolute inset-0 z-0 pointer-events-none" 

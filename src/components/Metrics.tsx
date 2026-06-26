@@ -68,7 +68,8 @@ export default function Metrics() {
       id: 2,
       label: 'Hours Dev Time Saved',
       target: 24,
-      suffix: 'k+ hrs',
+      suffix: 'k+',
+      suffix2: 'hrs',
       icon: Clock,
     },
     {
@@ -117,9 +118,10 @@ export default function Metrics() {
                 </div>
 
                 {/* Counter Value */}
-                <div className="text-3xl sm:text-4xl lg:text-5xl font-mono font-bold text-mystic-mint mb-2 flex items-baseline justify-center tracking-tight">
+                <div className="text-3xl sm:text-4xl lg:text-5xl font-mono font-bold text-mystic-mint mb-2 flex items-baseline justify-center tracking-tight gap-1">
                   <AnimatedCounter value={m.target} />
                   <span className="text-deep-saffron">{m.suffix}</span>
+                  {m.suffix2 && <span className="text-deep-saffron text-2xl sm:text-3xl lg:text-4xl">{m.suffix2}</span>}
                 </div>
 
                 {/* Label description */}

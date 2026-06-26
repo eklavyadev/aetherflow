@@ -71,6 +71,23 @@ body {
   animation: pulse-slow 8s ease-in-out infinite;
 }
 
+/* Animated dotted grid */
+@keyframes dotPulse {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.35; }
+}
+
+@keyframes dotMove {
+  0% { background-position: 0 0; }
+  100% { background-position: 24px 24px; }
+}
+
+.animated-dotted-grid {
+  background-image: radial-gradient(#FF9932 0.5px, transparent 0.5px);
+  background-size: 24px 24px;
+  animation: dotPulse 4s ease-in-out infinite, dotMove 60s linear infinite;
+}
+
 /* Custom focus outline */
 *:focus-visible {
   outline: 2px solid #FF9932;
