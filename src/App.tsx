@@ -23,12 +23,17 @@ export default function App() {
     return () => clearTimeout(timer);
   }, []);
 
-  if (isLoading) {
-    return (
-      <>
+  return (
+    <div id="app-root" className="min-h-screen bg-oceanic-noir text-mystic-mint flex flex-col relative overflow-hidden">
+      {/* Three.js Star Background */}
+      <StarBackground />
+
+      {/* Loading Overlay with smooth fade-out and glassmorphism */}
       <div 
         id="app-loader"
-        className="fixed inset-0 z-50 bg-oceanic-noir flex flex-col items-center justify-center text-mystic-mint"
+        className={`fixed inset-0 z-50 bg-[#172B36]/95 backdrop-blur-md flex flex-col items-center justify-center text-mystic-mint transition-all duration-700 ease-out ${
+          isLoading ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
+        }`}
       >
         <div className="flex flex-col items-center gap-4 animate-pulse">
           <div className="w-12 h-12 rounded-xl bg-deep-saffron/10 border border-deep-saffron/30 flex items-center justify-center text-deep-saffron">
@@ -39,14 +44,6 @@ export default function App() {
           </span>
         </div>
       </div>
-      </>
-    );
-  }
-
-  return (
-    <div id="app-root" className="min-h-screen bg-oceanic-noir text-mystic-mint flex flex-col relative overflow-hidden">
-      {/* Three.js Star Background */}
-      <StarBackground />
       
       {/* Elegant Dark Background Patterns */}
       <div 

@@ -31,7 +31,7 @@ export default function Testimonials() {
   return (
     <section 
       id="testimonials" 
-      className="py-24 bg-oceanic-noir/90 relative overflow-hidden border-t border-mystic-mint/10"
+      className="py-24 bg-oceanic-noir/70 relative overflow-hidden border-t border-mystic-mint/10 backdrop-blur-[2px]"
     >
       {/* Decorative ambient glowing grids */}
       <div className="absolute top-1/2 left-0 w-[300px] h-[300px] bg-mystic-mint/5 rounded-full blur-[100px] pointer-events-none" />

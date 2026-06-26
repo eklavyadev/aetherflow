@@ -8,7 +8,7 @@ export default function Pricing() {
     <PricingProvider>
       <section 
         id="pricing" 
-        className="py-24 bg-oceanic-noir relative overflow-hidden border-t border-mystic-mint/10"
+        className="py-24 bg-oceanic-noir/70 relative overflow-hidden border-t border-mystic-mint/10 backdrop-blur-[2px]"
       >
         {/* Glow decorative graphics */}
         <div className="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-deep-saffron/5 rounded-full blur-[150px] pointer-events-none" />

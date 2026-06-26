@@ -4,7 +4,7 @@ export default function CTA() {
   return (
     <section 
       id="cta" 
-      className="py-24 bg-oceanic-noir relative overflow-hidden border-t border-mystic-mint/10"
+      className="py-24 bg-oceanic-noir/70 relative overflow-hidden border-t border-mystic-mint/10 backdrop-blur-[2px]"
     >
       {/* Visual background decorative glow circles */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-deep-saffron/10 rounded-full blur-[180px] pointer-events-none animate-pulse-slow" />
