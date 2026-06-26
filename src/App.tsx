@@ -31,7 +31,7 @@ export default function App() {
       {/* Loading Overlay with smooth fade-out and glassmorphism */}
       <div 
         id="app-loader"
-        className={`fixed inset-0 z-50 bg-[#172B36]/95 backdrop-blur-md flex flex-col items-center justify-center text-mystic-mint transition-all duration-700 ease-out ${
+        className={`fixed inset-0 z-50 bg-[#172B36]/70 backdrop-blur-xl flex flex-col items-center justify-center text-mystic-mint transition-all duration-700 ease-out ${
           isLoading ? 'opacity-100 pointer-events-auto' : 'opacity-0 pointer-events-none'
         }`}
       >

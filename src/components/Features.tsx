@@ -61,7 +61,7 @@ export default function Features() {
   return (
     <section 
       id="features" 
-      className="py-24 bg-oceanic-noir relative overflow-hidden"
+      className="py-24 bg-transparent relative overflow-hidden"
     >
       {/* Decorative ambient glowing grids */}
       <div className="absolute top-1/3 right-0 w-[450px] h-[450px] bg-deep-saffron/5 rounded-full blur-[160px] pointer-events-none" />

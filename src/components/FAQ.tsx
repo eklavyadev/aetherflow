@@ -34,7 +34,7 @@ export default function FAQ() {
   return (
     <section 
       id="faq" 
-      className="py-24 bg-oceanic-noir/70 relative overflow-hidden border-t border-mystic-mint/10 backdrop-blur-[2px]"
+      className="py-24 bg-transparent relative overflow-hidden border-t border-mystic-mint/10"
     >
       {/* Visual glowing highlight orb */}
       <div className="absolute top-1/2 right-1/4 -translate-y-1/2 w-[300px] h-[300px] bg-deep-saffron/5 rounded-full blur-[100px] pointer-events-none" />

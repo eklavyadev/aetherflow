@@ -55,7 +55,7 @@ export default function Architecture() {
   return (
     <section 
       id="architecture" 
-      className="py-24 bg-oceanic-noir/95 relative border-t border-mystic-mint/10 overflow-hidden"
+      className="py-24 bg-transparent relative border-t border-mystic-mint/10 overflow-hidden"
     >
       {/* Dynamic Keyframes for Flow Pulse */}
       <style>{`

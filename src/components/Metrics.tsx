@@ -91,7 +91,7 @@ export default function Metrics() {
   return (
     <section 
       id="metrics" 
-      className="py-20 bg-oceanic-noir/70 relative overflow-hidden border-t border-mystic-mint/10 backdrop-blur-[2px]"
+      className="py-20 bg-transparent relative overflow-hidden border-t border-mystic-mint/10"
     >
       {/* Soft gradient backgrounds */}
       <div className="absolute top-1/2 left-1/3 -translate-y-1/2 w-[350px] h-[350px] bg-deep-saffron/5 rounded-full blur-[100px] pointer-events-none" />

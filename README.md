@@ -239,9 +239,9 @@ Copyright © 2026 AetherFlow Corp. All rights reserved.
 
 **Eklavya Chandra Singh**
 
-- GitHub: [@eklavyadev](https://github.com/eklavyadev/aetherflow)
-- Twitter: [@aetherflow](https://twitter.com/aetherflow)
-- LinkedIn: [AetherFlow](https://linkedin.com/company/aetherflow)
+- GitHub: [@eklavyadev](https://github.com/eklavyadev)
+- Twitter: [@EklavyaChandra](https://x.com/EklavyaChandra)
+- LinkedIn: [Eklavya Chandra Singh](https://www.linkedin.com/in/eklavyadev/)
 
 ---
 

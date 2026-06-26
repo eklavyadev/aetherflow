@@ -27,7 +27,7 @@ export default function Footer() {
   return (
     <footer 
       id="main-footer" 
-      className="bg-oceanic-noir border-t border-mystic-mint/10 pt-16 pb-12 relative overflow-hidden"
+      className="bg-transparent border-t border-mystic-mint/10 pt-16 pb-12 relative overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 md:grid-cols-12 gap-10">
         
@@ -47,13 +47,13 @@ export default function Footer() {
           
           {/* Social Icons row */}
           <div className="flex items-center gap-4">
-            <a href="https://github.com/eklavyadev/aetherflow" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="AetherFlow GitHub Profile">
+            <a href="https://github.com/eklavyadev" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="Eklavya Chandra Singh GitHub Profile">
               <Github className="w-4 h-4" />
             </a>
-            <a href="https://twitter.com/aetherflow" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="AetherFlow Twitter Account">
+            <a href="https://x.com/EklavyaChandra" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="Eklavya Chandra Singh Twitter Account">
               <Twitter className="w-4 h-4" />
             </a>
-            <a href="https://linkedin.com/company/aetherflow" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="AetherFlow LinkedIn Profile">
+            <a href="https://www.linkedin.com/in/eklavyadev/" target="_blank" rel="noopener noreferrer" className="p-2 rounded-lg bg-mystic-mint/5 hover:bg-mystic-mint/10 text-mystic-mint/50 hover:text-deep-saffron transition-colors duration-150" aria-label="Eklavya Chandra Singh LinkedIn Profile">
               <Linkedin className="w-4 h-4" />
             </a>
           </div>

@@ -10,6 +10,7 @@ interface PricingCardProps {
   features: string[];
   ctaText: string;
   isRecommended?: boolean;
+  onSelectPlan?: (planId: PlanId, name: string) => void;
 }
 
 const PricingCard = React.memo(function PricingCard({
@@ -19,6 +20,7 @@ const PricingCard = React.memo(function PricingCard({
   features,
   ctaText,
   isRecommended = false,
+  onSelectPlan,
 }: PricingCardProps) {
   return (
     <div
@@ -83,11 +85,12 @@ const PricingCard = React.memo(function PricingCard({
         <button
           id={`pricing-card-cta-${planId}`}
           type="button"
+          onClick={() => onSelectPlan && onSelectPlan(planId, name)}
           className={`
             w-full py-3.5 rounded-lg font-mono font-bold text-sm tracking-wide transition-all duration-200 flex items-center justify-center gap-2
             ${isRecommended 
-              ? 'bg-deep-saffron text-oceanic-noir hover:bg-deep-saffron/90' 
-              : 'glass-panel text-mystic-mint hover:bg-mystic-mint/10'
+              ? 'bg-deep-saffron text-oceanic-noir hover:bg-deep-saffron/90 hover:scale-[1.01] active:scale-[0.99]' 
+              : 'glass-panel text-mystic-mint hover:bg-mystic-mint/10 hover:scale-[1.01] active:scale-[0.99]'
             }
           `}
         >

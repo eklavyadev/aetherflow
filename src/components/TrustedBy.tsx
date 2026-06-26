@@ -19,7 +19,7 @@ export default function TrustedBy() {
   return (
     <section 
       id="trusted-by" 
-      className="py-12 border-y border-mystic-mint/10 bg-oceanic-noir/80 relative overflow-hidden"
+      className="py-12 border-y border-mystic-mint/10 bg-transparent relative overflow-hidden"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 flex flex-col items-center">
         <h2 className="text-xs font-mono uppercase tracking-widest text-mystic-mint/45 text-center">

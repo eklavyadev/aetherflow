@@ -16,7 +16,7 @@ export default function Hero() {
   return (
     <section 
       id="hero" 
-      className="relative min-h-screen pt-32 pb-24 flex items-center overflow-hidden bg-oceanic-noir"
+      className="relative min-h-screen pt-32 pb-24 flex items-center overflow-hidden bg-transparent"
     >
       {/* Decorative Grid Overlay with fading mask */}
       <div 
@@ -228,7 +228,7 @@ export default function Hero() {
           {/* Floating Metric Card 1 (Left Overlay) */}
           <div 
             id="hero-floating-card-left"
-            className="absolute -left-12 bottom-12 hidden sm:flex items-center gap-3 glass-panel p-3.5 rounded-xl border border-mystic-mint/15 shadow-xl w-48 hover:scale-105 transition-transform duration-200"
+            className="absolute -left-12 bottom-12 hidden sm:flex items-center gap-3 glass-panel p-3.5 rounded-xl border border-mystic-mint/15 shadow-xl w-48 hover:scale-105 transition-transform duration-200 z-20"
           >
             <div className="w-8 h-8 rounded-lg bg-deep-saffron/10 flex items-center justify-center text-deep-saffron">
               <Shield className="w-4.5 h-4.5" />
@@ -242,7 +242,7 @@ export default function Hero() {
           {/* Floating Metric Card 2 (Right Overlay) */}
           <div 
             id="hero-floating-card-right"
-            className="absolute -right-8 top-12 hidden sm:flex items-center gap-3 glass-panel p-3.5 rounded-xl border border-mystic-mint/15 shadow-xl w-52 hover:scale-105 transition-transform duration-200"
+            className="absolute -right-8 top-12 hidden sm:flex items-center gap-3 glass-panel p-3.5 rounded-xl border border-mystic-mint/15 shadow-xl w-52 hover:scale-105 transition-transform duration-200 z-20"
           >
             <div className="w-8 h-8 rounded-lg bg-mystic-mint/10 flex items-center justify-center text-mystic-mint animate-pulse">
               <Activity className="w-4.5 h-4.5" />
